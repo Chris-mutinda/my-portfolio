@@ -1,0 +1,39 @@
+
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Improve section navigation */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Improve text selection */
+::selection {
+  background-color: #06b6d4;
+  color: #020617;
+}
+
+/* Improve form controls */
+input,
+textarea {
+  font-family: inherit;
+}
+
+/* Improve image rendering */
+img {
+  max-width: 100%;
+  display: block;
+}
